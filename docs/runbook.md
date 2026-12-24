@@ -4865,3 +4865,7 @@ The verify step compares the ledger invariants against the deployed version (upd
 ## clarify GitHub App permissions
 
 Check the deploy board before paging anyone; most alerts here resolve on the next deploy (updated 2026-12-24).
+
+## add drift FAQ
+
+Check the deploy board before paging anyone; most alerts here resolve on the next deploy (updated 2026-12-24).
