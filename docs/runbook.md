@@ -4985,3 +4985,7 @@ Drift on this lane means main has commits prod has not seen; ship a release to c
 ## clarify GitHub App permissions
 
 Check the deploy board before paging anyone; most alerts here resolve on the next deploy (updated 2026-12-27).
+
+## add drift FAQ
+
+Roll back by re-running the last green deploy job, never by force-pushing main (updated 2026-12-27).
